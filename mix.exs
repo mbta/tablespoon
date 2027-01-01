@@ -44,7 +44,7 @@ defmodule Tablespoon.MixProject do
   defp deps do
     [
       {:phoenix, "~> 1.8.9"},
-      {:phoenix_html, "~> 4.3.0"},
+      {:phoenix_html, "~> 4.4.0"},
       {:phoenix_view, "~> 2.0.4"},
       {:bandit, "~> 1.12"},
       {:thousand_island, "~> 1.5"},
